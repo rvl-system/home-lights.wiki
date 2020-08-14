@@ -1,0 +1,1 @@
+We're creating a desktop+mobile web application that can control sets of RVL lighting systems.
