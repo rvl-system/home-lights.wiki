@@ -8,4 +8,4 @@ We're creating a desktop+mobile web application that can control sets of RVL lig
   - Only controllers associated with the scene's room can be assigned to a scene
 - controller: a physical RVL controller connected to an LED strip
 - pattern: An animation pattern that can be displayed on an RVL controller
-  - Patterns are defined in https://github.com/rvl-system/rvl-node
+  - Patterns are defined in https://github.com/rvl-system/rvl-node/blob/master/src/animation.ts
