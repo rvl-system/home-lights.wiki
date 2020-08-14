@@ -1,6 +1,6 @@
 We're creating a desktop+mobile web application that can control sets of RVL lighting sets.
 
-**Definitions: **
+**Definitions:**
 
 - room: A room is an entity that corresponds to a physical room in a living space
   - rooms have controllers and scenes associated with them
