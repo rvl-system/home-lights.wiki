@@ -1,4 +1,4 @@
-We're creating a desktop+mobile web application that can control sets of RVL lighting sets.
+We're creating a desktop+mobile web application that can control sets of RVL lighting controllers.
 
 **Definitions:**
 
